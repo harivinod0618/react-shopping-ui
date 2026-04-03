@@ -1,38 +1,197 @@
-.App {
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.title{
+  font-size: medium;
+}
+/* Full width banner */
+.banner-section {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Image */
+.banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.collection-section {
+  width: 100%;
+  padding: 20px 0;   /* remove side padding */
+  margin: 0;
+}
+
+.collection-title {
+  margin-bottom: 15px;
+}
+
+/* Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  width: 100%;
+  padding: 0 10px; /* small inner spacing */
+}
+
+/* Card */
+.product-card {
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Info */
+.product-info {
+  padding: 10px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.product-name {
+  font-size: 14px;
+  margin-bottom: 5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.product-price {
+  font-weight: bold;
+  color: #1F3A5F;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Banner improvement */
+.bannerbox {
+  margin: 15px 0;
+}
+
+.bannerbox img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Footer.css */
+.footer {
+  background-color: #1F3A5F;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-content h2 {
+  margin-bottom: 8px;
+}
+
+.footer-content p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Social Icons */
+.footer-social {
+  margin: 15px 0;
+}
+
+.footer-social svg {
+  margin: 0 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.footer-social svg:hover {
+  color: #FF6B6B;
+}
+
+/* Bottom */
+.footer-bottom {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.header-section {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-between;
+  background-color: #1F3A5F;
+  color: #FFFFFF;
+  padding: 12px 20px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Logo */
+.logo {
+  margin: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Center Menu */
+.center ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.center ul li {
+  cursor: pointer;
+}
+
+.center ul li:hover {
+  color: #FF6B6B;
+}
+
+/* Search */
+.search {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  
+}
+
+.search-icon {
+  color: #1F3A5F;
+}
+
+/* Right */
+.right {
+  display: flex;
+  gap: 20px;
+}
+
+.signin, .cart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.signin:hover, .cart:hover {
+  color: #FF6B6B;
 }
